@@ -22,10 +22,10 @@ const Contact = () => {
                 <div>
                   <h3 className="font-semibold text-lg">Email</h3>
                   <a 
-                    href="mailto:clement.ng@gmail.com" 
+                    href="mailto:clement.ngtop1@gmail.com" 
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    clement.ng@gmail.com
+                    clement.ngtop1@gmail.com
                   </a>
                 </div>
               </div>
@@ -76,7 +76,7 @@ const Contact = () => {
               <Button 
                 variant="secondary" 
                 size="lg"
-                onClick={() => window.location.href = 'mailto:clement.ng@gmail.com?subject=Free%20Consultation%20Request'}
+                onClick={() => window.location.href = 'mailto:clement.ngtop1@gmail.com?subject=Free%20Consultation%20Request'}
                 className="bg-white text-primary hover:bg-white/90 font-semibold"
               >
                 Schedule Free Consultation
