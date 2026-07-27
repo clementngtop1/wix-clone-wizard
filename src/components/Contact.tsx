@@ -76,7 +76,7 @@ const Contact = () => {
               <Button 
                 variant="secondary" 
                 size="lg"
-                onClick={() => window.location.href = 'mailto:clement.ng@ancycomwebsolutions.info?subject=Free%20Consultation%20Request'}
+                onClick={() => window.location.href = 'mailto:clement.ng@gmail.com?subject=Free%20Consultation%20Request'}
                 className="bg-white text-primary hover:bg-white/90 font-semibold"
               >
                 Schedule Free Consultation
