@@ -22,10 +22,10 @@ const Contact = () => {
                 <div>
                   <h3 className="font-semibold text-lg">Email</h3>
                   <a 
-                    href="mailto:clement.ng@ancycomwebsolutions.info" 
+                    href="mailto:clement.ng@gmail.com" 
                     className="text-muted-foreground hover:text-primary transition-colors"
                   >
-                    clement.ng@ancycomwebsolutions.info
+                    clement.ng@gmail.com
                   </a>
                 </div>
               </div>
